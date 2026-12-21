@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelley Harris — Beauty, Style & Real Life After 40</title>
+<meta name="claude:search" content="Personal website for Kelley Harris, a Los Angeles creator sharing beauty, style and real-life inspiration for women over 40. One scrolling page with an oversized editorial hero, an about section with a photo collage, expanding photo panels, a scrollable photo strip, brand partners, shop links and a contact form for brands. Bold pink, plum and gold palette with large serif type, like a fashion magazine or influencer portfolio site.">
+<meta name="description" content="Kelley Harris is a Los Angeles creator showing women over 40 that getting older doesn't mean giving up on yourself, your style, or your life. We don't start over. We keep going.">
+<meta property="og:title" content="Kelley Harris — We don't start over. We keep going.">
+<meta property="og:description" content="Beauty, style and real-life inspiration for women who are still growing, still curious, and still saying yes.">
+<meta property="og:image" content="img/hero-balcony.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pink:#D76B9A; --plum:#6B4A70; --gold:#C4A15A; --blush:#F6EAF0; --cream:#FCF8F3; --ink:#2E2830;
+  --line:rgba(46,40,48,.16);
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --pad:max(28px,calc((100vw - 1240px)/2 + 28px));
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1;letter-spacing:-.015em}
+h2{font-size:clamp(46px,7vw,104px)}
+em{font-style:italic;color:var(--pink)}
+.btn{display:inline-block;padding:15px 30px;border:1px solid var(--ink);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;transition:.3s;white-space:nowrap}
+.btn.solid{background:var(--ink);color:var(--cream)}
+.btn.solid:hover{background:var(--plum);border-color:var(--plum)}
+.btn:not(.solid):hover{background:var(--ink);color:var(--cream)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.35s}
+header.scrolled{background:rgba(252,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px;padding:0 28px;max-width:1400px;margin:0 auto}
+.logo{font-family:var(--serif);font-size:27px;font-weight:600}
+.logo i{color:var(--pink);font-weight:500}
+nav ul{display:flex;gap:34px;list-style:none;align-items:center}
+nav a{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+nav a:not(.btn):hover{color:var(--pink)}
+nav .btn{padding:11px 22px}
+.menu{display:none;background:none;border:0;font:inherit;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;cursor:pointer}
+
+/* hero */
+.hero{position:relative;min-height:100vh;background:var(--blush);overflow:hidden;display:flex;align-items:flex-end}
+.hero-photo{position:absolute;top:0;right:0;bottom:0;width:46%}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(46,40,48,.5))}
+.badge{position:absolute;z-index:3;right:5vw;bottom:9vh;width:150px;height:150px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+.badge text{font-family:var(--sans);font-size:10.6px;letter-spacing:.22em;font-weight:500;text-transform:uppercase;fill:var(--ink)}
+.badge span{font-family:var(--serif);font-size:44px;font-style:italic;line-height:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-in{position:relative;z-index:2;width:100%;padding:110px 28px 36px var(--pad)}
+.loc{font-size:14px;letter-spacing:.06em;color:var(--plum);font-weight:400;margin-bottom:6px}
+.hero h1{font-size:clamp(64px,min(10.8vw,17.5vh),210px);line-height:1;letter-spacing:-.025em}
+.hero .ln{display:block;overflow:hidden;line-height:1;padding:0 0 .26em;margin-bottom:-.3em}
+.hero .ln:first-child{margin-top:-.08em}
+.hero .ln b{display:block;line-height:.8;padding-top:.1em;font-weight:inherit;transform:translateY(105%);animation:rise 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero .ln:nth-child(2) b{animation-delay:.12s}.hero .ln:nth-child(3) b{animation-delay:.24s}
+.hero .keep b{padding-bottom:.3em;margin-bottom:-.3em;--edge:calc(54vw - var(--pad) - 4px);white-space:nowrap;color:transparent;background:linear-gradient(90deg,var(--ink) var(--edge),var(--cream) var(--edge));-webkit-background-clip:text;background-clip:text}
+.hero .keep i{font-style:italic}
+@keyframes rise{to{transform:none}}
+.hero-foot{display:flex;flex-direction:column;align-items:flex-start;gap:18px;margin-top:38px;padding-top:22px;border-top:1px solid var(--gold);width:calc(54vw - 60px)}
+.lede{max-width:470px;font-size:17px;line-height:1.55;color:#4a3f4c}
+.hero-btns{display:flex;gap:14px}
+.hero-btns .btn{padding:14px 24px}
+.hero-btns .btn:not(.solid){background:var(--cream)}
+.hero-btns .btn:not(.solid):hover{background:var(--ink)}
+
+/* ticker */
+.ticker{background:var(--pink);color:var(--cream);overflow:hidden;white-space:nowrap;padding:14px 0 6px;border-block:1px solid var(--ink)}
+.ticker .track{display:inline-flex;animation:slide 30s linear infinite}
+.ticker span{font-family:var(--serif);font-size:clamp(54px,8.5vw,128px);font-style:italic;line-height:1.1;padding-right:.5em}
+.ticker span.o{font-style:normal;-webkit-text-stroke:1.5px var(--cream);color:transparent}
+.ticker span.g{color:var(--ink);font-style:normal;font-size:.5em;vertical-align:.45em;padding-right:.9em}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* about */
+section{padding:130px 0}
+.about{background:var(--plum);color:var(--cream);position:relative;overflow:hidden}
+.about-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(40px,7vw,110px);align-items:center;padding:0 28px 0 var(--pad);max-width:none}
+.collage{position:relative;padding-bottom:12%}
+.collage .a{width:82%;aspect-ratio:4/5;object-fit:cover;object-position:62% 25%;box-shadow:24px 24px 0 var(--gold)}
+.collage .b{position:absolute;right:0;bottom:0;width:42%;aspect-ratio:3/4;object-fit:cover;object-position:50% 40%;border:8px solid var(--cream);transform:rotate(4deg);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.about h2{margin-bottom:30px}
+.about h2 em{color:var(--gold)}
+.about p{color:rgba(252,248,243,.85);margin-bottom:20px;max-width:520px}
+.big{margin-top:44px;padding-top:30px;border-top:1px solid rgba(252,248,243,.3);display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
+.big b{font-family:var(--serif);font-weight:500;font-size:clamp(80px,11vw,170px);line-height:.85;color:var(--gold)}
+.big span{max-width:220px;font-size:15px;letter-spacing:.14em;text-transform:uppercase;line-height:1.5}
+
+/* panels */
+.world{background:var(--cream);padding-bottom:0}
+.world-head{padding:0 28px 56px var(--pad);max-width:none}
+.panels{display:flex;height:84vh;min-height:560px;gap:0}
+.panel{position:relative;flex:1;overflow:hidden;transition:flex .8s cubic-bezier(.2,.8,.2,1);cursor:default;border-right:2px solid var(--cream)}
+.panel:last-child{border-right:0}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(46,40,48,.82))}
+.panel .t{position:absolute;z-index:2;left:30px;right:30px;bottom:34px;color:var(--cream)}
+.panel h3{font-size:clamp(48px,6vw,92px);font-style:italic}
+.panel p{max-width:340px;max-height:0;opacity:0;overflow:hidden;transition:.6s;font-size:17px;line-height:1.5}
+.panels:hover .panel{flex:.8}
+.panels .panel:hover{flex:2.4}
+.panel:hover img{transform:scale(1.06)}
+.panel:hover p,.panel:focus-within p{max-height:140px;opacity:1;margin-top:12px}
+
+/* strip */
+.strip-sec{background:var(--blush);overflow:hidden}
+.strip-head{display:flex;justify-content:space-between;align-items:flex-end;padding:0 28px 50px var(--pad);gap:20px}
+.arrows{display:flex;gap:12px}
+.arrows button{width:56px;height:56px;border:1px solid var(--ink);background:transparent;font-size:22px;cursor:pointer;transition:.25s;color:var(--ink)}
+.arrows button:hover{background:var(--ink);color:var(--cream)}
+.strip{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 28px 14px var(--pad);scrollbar-width:thin;scrollbar-color:var(--pink) transparent}
+.strip figure{flex:0 0 auto;height:min(72vh,680px);scroll-snap-align:start;cursor:zoom-in;overflow:hidden;min-width:0}
+.strip figure:nth-child(even){margin-top:46px;height:min(64vh,600px)}
+.strip img{height:100%;width:auto;max-width:none;transition:transform .9s}
+.strip figure:hover img{transform:scale(1.05)}
+
+/* partners */
+.partners{background:var(--ink);color:var(--cream);text-align:center;padding:100px 0}
+.partners .with{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:26px}
+.names{display:flex;justify-content:center;align-items:center;gap:clamp(24px,5vw,80px);flex-wrap:wrap;font-family:var(--serif);font-size:clamp(64px,13vw,200px);line-height:.95;font-weight:500}
+.names i{font-style:italic;color:var(--pink)}
+.names .x{font-size:.3em;color:var(--gold);font-style:normal}
+
+/* shop */
+.shop{background:var(--cream)}
+.shop-in{padding:0 28px 0 var(--pad)}
+.shop h2{margin-bottom:50px}
+.shop ul{list-style:none;border-top:2px solid var(--ink);margin-right:calc(var(--pad) - 28px)}
+.shop li a{position:relative;display:flex;justify-content:space-between;align-items:center;padding:34px 8px;border-bottom:2px solid var(--ink);font-family:var(--serif);font-size:clamp(44px,7vw,112px);line-height:1;overflow:hidden;isolation:isolate;transition:padding .4s,color .4s}
+.shop li a::before{content:"";position:absolute;inset:0;background:var(--pink);transform:translateY(101%);transition:transform .5s cubic-bezier(.2,.8,.2,1);z-index:-1}
+.shop li a:hover::before,.shop li a:focus-visible::before{transform:none}
+.shop li a:hover{padding-left:34px;padding-right:34px;color:var(--ink)}
+.shop li a i{font-style:normal;font-size:.6em;transition:transform .4s}
+.shop li a:hover i{transform:translateX(10px) rotate(-45deg)}
+
+/* contact */
+.contact{padding:0;display:grid;grid-template-columns:1fr 1fr;background:var(--pink);color:var(--ink)}
+.contact-img{min-height:660px;position:relative}
+.contact-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.contact-copy{padding:110px 6vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.contact h2{font-size:clamp(56px,7.4vw,118px);margin-bottom:26px}
+.contact h2 em{color:var(--cream)}
+.contact p{max-width:430px;margin-bottom:36px;font-size:19px;color:var(--ink)}
+.contact .btn{border-color:var(--ink);background:var(--ink);color:var(--cream)}
+.contact .btn:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+
+footer{background:var(--ink);color:#a89fa8;padding:34px 0;font-size:13px}
+footer .in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;padding:0 28px 0 var(--pad)}
+footer .logo{color:var(--cream);font-size:22px}
+.soc{display:flex;gap:26px;letter-spacing:.18em;text-transform:uppercase;font-size:11px}
+.soc a:hover{color:var(--gold)}
+
+/* lightbox + reveal */
+.lb{position:fixed;inset:0;background:rgba(46,40,48,.95);z-index:100;display:none;align-items:center;justify-content:center;padding:30px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-height:92vh;max-width:92vw;object-fit:contain}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s,transform .9s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}
+  .hero .ln b{transform:none;animation:none}.ticker .track,.badge svg{animation:none}
+}
+
+@media (max-width:900px){
+  section{padding:84px 0}
+  .menu{display:block}
+  nav ul{position:absolute;top:78px;left:0;right:0;background:var(--cream);flex-direction:column;gap:0;border-bottom:1px solid var(--line);display:none}
+  nav ul.open{display:flex}
+  nav li{width:100%;text-align:center;padding:18px 0;border-top:1px solid var(--line)}
+  .hero{display:block;min-height:0}
+  .hero-photo{position:relative;width:100%;height:72vh;margin-top:78px}
+  .hero-photo::after{display:none}
+  .badge{right:20px;bottom:auto;top:calc(72vh - 75px + 78px);width:120px;height:120px}
+  .badge text{font-size:10.2px}.badge span{font-size:36px}
+  .hero-in{padding:34px 24px 50px}
+  .hero h1{font-size:clamp(60px,19vw,120px)}
+  .hero .keep b{white-space:normal;background:none;color:var(--ink);padding-bottom:.1em;margin-bottom:0}
+  .hero .keep i{color:var(--plum)}
+  .hero-foot{width:100%}.hero-btns{flex-wrap:wrap}.lede{max-width:none}
+  .about-grid,.contact{grid-template-columns:1fr}
+  .about-grid{padding:0 28px}
+  .collage{margin-bottom:30px}.collage .a{box-shadow:14px 14px 0 var(--gold)}
+  .world-head,.strip-head{padding:0 24px 40px}
+  .panels{flex-direction:column;height:auto}
+  .panel{flex:none;height:62vh;border-right:0;border-bottom:2px solid var(--cream)}
+  .panels:hover .panel,.panels .panel:hover{flex:none}
+  .panel p{max-height:none;opacity:1;margin-top:10px}
+  .strip{padding-left:24px}.strip figure,.strip figure:nth-child(even){height:62vh;margin-top:0}
+  .arrows button{width:48px;height:48px}
+  .shop-in{padding:0 24px}.shop ul{margin-right:0}
+  .contact-img{min-height:480px}.contact-copy{padding:70px 28px}
+  footer .in{padding:0 24px}
+}
+
+.contact-copy{align-items:stretch;padding:100px 5vw 100px 5vw}
+.contact h2{font-size:clamp(52px,6vw,96px);margin-bottom:16px}
+.contact p.intro{max-width:480px;margin-bottom:28px;font-size:18px}
+#cf{max-width:560px;display:grid;gap:16px}
+#cf .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#cf .f{display:flex;flex-direction:column;gap:6px;min-width:0}
+#cf label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
+#cf label span{text-transform:none;letter-spacing:0;font-weight:300;opacity:.75}
+#cf input,#cf select,#cf textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--cream);border:1px solid var(--ink);border-radius:0;padding:13px 14px;transition:box-shadow .2s}
+#cf textarea{resize:vertical;min-height:120px}
+#cf input:focus,#cf select:focus,#cf textarea:focus{outline:none;box-shadow:0 0 0 3px var(--ink)}
+#cf .invalid{border-color:#8a1c3c;box-shadow:0 0 0 2px #8a1c3c}
+#cf .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#cf button{justify-self:start;cursor:pointer;font-family:var(--sans)}
+#cf button[disabled]{opacity:.6;cursor:wait}
+.status{min-height:1.6em;font-size:16px;font-weight:400;margin:0}
+.status.ok{font-weight:500}
+@media (max-width:900px){#cf .row{grid-template-columns:1fr}.contact-copy{padding:70px 24px}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="nav">
+    <a href="#" class="logo">Kelley <i>Harris</i></a>
+    <nav>
+      <button class="menu" aria-label="Menu" aria-expanded="false">Menu</button>
+      <ul id="links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#world">Her World</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#partners">Partners</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#contact" class="btn solid">Work With Me</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <div class="hero-photo"><img src="img/hero-balcony.jpg" alt="Kelley Harris on a Los Angeles balcony in a black halter bodysuit and trousers"></div>
+  <div class="badge" aria-hidden="true">
+    <svg viewBox="0 0 150 150"><defs><path id="c" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#c">Still growing ✦ Still curious ✦ Still saying yes ✦ </textPath></text></svg>
+    <span>40+</span>
+  </div>
+  <div class="hero-in">
+    <p class="loc">Los Angeles · Kelley Harris</p>
+    <h1>
+      <span class="ln"><b>We don't</b></span>
+      <span class="ln"><b><em>start over.</em></b></span>
+      <span class="ln keep"><b>We keep <i>going.</i></b></span>
+    </h1>
+    <div class="hero-foot">
+      <p class="lede">Beauty, style, and real-life inspiration for women who are still growing, still curious, and still saying yes.</p>
+      <div class="hero-btns">
+        <a class="btn solid" href="https://www.instagram.com/kelleyjeanneharris/" target="_blank" rel="noopener">Follow on Instagram</a>
+        <a class="btn" href="#shop">Shop My Favorites</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <span>We keep growing</span><span class="g">✦</span><span class="o">We keep going</span><span class="g">✦</span><span>We keep saying yes</span><span class="g">✦</span>
+    <span>We keep growing</span><span class="g">✦</span><span class="o">We keep going</span><span class="g">✦</span><span>We keep saying yes</span><span class="g">✦</span>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="collage reveal">
+      <img class="a" src="img/studio-smile.jpg" alt="Kelley smiling with her arms crossed, in a black sleeveless top" loading="lazy">
+      <img class="b" src="img/studio-chair-side.jpg" alt="Kelley leaning on a director's chair in red-soled heels" loading="lazy">
+    </div>
+    <div class="reveal">
+      <h2>I left corporate to chase the <em>dream.</em></h2>
+      <p>I'm a Los Angeles-based creator who traded corporate life for the career I actually wanted.</p>
+      <p>Now I show women over 40 that getting older doesn't mean giving up on yourself, your style, or your life. I'm warm, candid, and a little high-maintenance, and I share beauty, style, and real-life inspiration for women who are still growing, still curious, and still saying yes.</p>
+      <div class="big"><b>2.5M+</b><span>views on a single video</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="world" id="world">
+  <div class="world-head reveal"><h2>Beauty. Style. <em>Real life.</em></h2></div>
+  <div class="panels">
+    <article class="panel" tabindex="0">
+      <img src="img/balcony-clutch.jpg" alt="Kelley holding a black quilted clutch" loading="lazy" style="object-position:50% 20%">
+      <div class="t"><h3>Beauty</h3><p>Skincare and the routines that keep us feeling like ourselves.</p></div>
+    </article>
+    <article class="panel" tabindex="0">
+      <img src="img/studio-blue.jpg" alt="Kelley in a cobalt blue dress on a rust armchair" loading="lazy" style="object-position:50% 25%">
+      <div class="t"><h3>Style</h3><p>Looks that fit the woman you are now.</p></div>
+    </article>
+    <article class="panel" tabindex="0">
+      <img src="img/balcony-bag.jpg" alt="Kelley with a black quilted handbag" loading="lazy" style="object-position:50% 20%">
+      <div class="t"><h3>Real life</h3><p>Reinvention, ambition, and the days in between. We don't start over. We keep going.</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="strip-sec" id="gallery">
+  <div class="strip-head reveal">
+    <h2>A little <em>look.</em></h2>
+    <div class="arrows"><button aria-label="Previous photos" data-dir="-1">←</button><button aria-label="Next photos" data-dir="1">→</button></div>
+  </div>
+  <div class="strip" id="strip" tabindex="0" aria-label="Photo gallery">
+    <figure><img src="img/balcony-profile.jpg" alt="Kelley in profile on a balcony" loading="lazy"></figure>
+    <figure><img src="img/studio-chair-wide.jpg" alt="Kelley in a director's chair with a blazer over her shoulder and red-soled heels" loading="lazy"></figure>
+    <figure><img src="img/studio-blue.jpg" alt="Kelley in a cobalt blue dress" loading="lazy"></figure>
+    <figure><img src="img/lounge.jpg" alt="Kelley seated in a warmly lit lounge looking at her phone" loading="lazy"></figure>
+    <figure><img src="img/studio-chair-side.jpg" alt="Kelley posed at a director's chair in a black dress and red-soled heels" loading="lazy"></figure>
+    <figure><img src="img/balcony-clutch.jpg" alt="Kelley holding a black clutch" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="partners" id="partners">
+  <div class="reveal">
+    <p class="with">Partnered with</p>
+    <div class="names"><span>OneSkin</span><span class="x">✦</span><i>TYMO</i></div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="shop-in">
+    <h2 class="reveal">Shop <em>my favorites.</em></h2>
+    <ul class="reveal">
+      <li><a href="https://www.shopltk.com/explore/kelleyjeanneharris" target="_blank" rel="noopener"><span>LTK</span><i>→</i></a></li>
+      <li><a href="https://www.amazon.com/shop/kelleyjeanneharris" target="_blank" rel="noopener"><span>Amazon Storefront</span><i>→</i></a></li>
+      <li><a href="https://linktr.ee/KelleyJeanneHarris" target="_blank" rel="noopener"><span>Linktree</span><i>→</i></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact" style="padding:0">
+  <div class="contact-img"><img src="img/hero-balcony.jpg" alt="Kelley on a sunlit balcony" loading="lazy" style="object-position:50% 22%"></div>
+  <div class="contact-copy reveal">
+    <h2>Let's work <em>together.</em></h2>
+    <p class="intro">Brand partnerships, collaborations, or just hello. Tell me a little about what you have in mind.</p>
+    <form id="cf" novalidate>
+      <div class="row">
+        <div class="f"><label for="cf-name">Your name</label><input id="cf-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="f"><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="cf-brand">Brand or company <span>(optional)</span></label><input id="cf-brand" name="brand" type="text" autocomplete="organization"></div>
+        <div class="f"><label for="cf-type">I'm reaching out about</label>
+          <select id="cf-type" name="topic"><option>A brand partnership</option><option>A collaboration</option><option>Something else</option></select></div>
+      </div>
+      <div class="f"><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" rows="4" required></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="cf-site">Leave this empty</label><input id="cf-site" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <button class="btn solid" type="submit">Send message</button>
+      <p class="status" id="cf-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <a href="#" class="logo">Kelley Harris</a>
+    <div class="soc">
+      <a href="https://www.instagram.com/kelleyjeanneharris/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.shopltk.com/explore/kelleyjeanneharris" target="_blank" rel="noopener">LTK</a>
+      <a href="https://www.amazon.com/shop/kelleyjeanneharris" target="_blank" rel="noopener">Amazon</a>
+      <a href="https://linktr.ee/KelleyJeanneHarris" target="_blank" rel="noopener">Linktree</a>
+    </div>
+    <span>© <span id="yr">2026</span> Kelley Harris. Some links may be affiliate links.</span>
+  </div>
+</footer>
+
+<div class="lb" id="lb"><img alt=""></div>
+
+<script>
+const hd=document.getElementById('top');
+addEventListener('scroll',()=>hd.classList.toggle('scrolled',scrollY>40),{passive:true});
+document.getElementById('yr').textContent=new Date().getFullYear();
+const mb=document.querySelector('.menu'),ul=document.getElementById('links');
+mb.onclick=()=>{const o=ul.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+ul.querySelectorAll('a').forEach(a=>a.onclick=()=>ul.classList.remove('open'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+/* photo strip: arrows, keys, drag */
+const strip=document.getElementById('strip');
+const step=()=>Math.min(strip.clientWidth*.7,640);
+document.querySelectorAll('.arrows button').forEach(b=>b.onclick=()=>strip.scrollBy({left:step()*b.dataset.dir,behavior:'smooth'}));
+strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();strip.scrollBy({left:step(),behavior:'smooth'})}if(e.key==='ArrowLeft'){e.preventDefault();strip.scrollBy({left:-step(),behavior:'smooth'})}});
+let down=false,sx=0,sl=0,moved=false;
+strip.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=false;sx=e.clientX;sl=strip.scrollLeft});
+addEventListener('pointermove',e=>{if(!down)return;const d=e.clientX-sx;if(Math.abs(d)>5){moved=true;strip.style.scrollSnapType='none';strip.scrollLeft=sl-d}});
+addEventListener('pointerup',()=>{if(down){down=false;strip.style.scrollSnapType=''}});
+/* lightbox */
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+strip.querySelectorAll('img').forEach(i=>i.addEventListener('click',()=>{if(moved)return;li.src=i.src;li.alt=i.alt;lb.classList.add('on')}));
+lb.onclick=()=>lb.classList.remove('on');
+addEventListener('keydown',e=>e.key==='Escape'&&lb.classList.remove('on'));
+/* contact form */
+const cf=document.getElementById('cf'),st=document.getElementById('cf-status');
+const FORM_ENDPOINT=''; /* set to the form service URL that delivers to Kelley's inbox */
+cf.addEventListener('submit',async e=>{
+  e.preventDefault();st.className='status';st.textContent='';
+  const fields=[...cf.querySelectorAll('[required]')];let bad=null;
+  fields.forEach(f=>{const ok=f.value.trim()&&f.checkValidity();f.classList.toggle('invalid',!ok);if(!ok&&!bad)bad=f});
+  if(bad){st.textContent='Please fill in the highlighted fields.';bad.focus();return}
+  if(cf.website.value)return;
+  if(!FORM_ENDPOINT){st.textContent="Preview only: this form isn't connected to an inbox yet, so nothing was sent.";return}
+  const btn=cf.querySelector('button');btn.disabled=true;btn.textContent='Sending…';
+  try{
+    const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:cf.name.value,email:cf.email.value,brand:cf.brand.value,topic:cf.topic.value,message:cf.message.value})});
+    if(!r.ok)throw 0;
+    cf.reset();st.className='status ok';st.textContent="Thank you! Your message is on its way to Kelley.";
+  }catch(_){st.textContent="Something went wrong and your message wasn't sent. Please try again in a moment."}
+  btn.disabled=false;btn.textContent='Send message';
+});
+cf.addEventListener('input',e=>e.target.classList.remove('invalid'));
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+
+</body>
+</html>

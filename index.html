@@ -400,7 +400,7 @@ lb.onclick=()=>lb.classList.remove('on');
 addEventListener('keydown',e=>e.key==='Escape'&&lb.classList.remove('on'));
 /* contact form */
 const cf=document.getElementById('cf'),st=document.getElementById('cf-status');
-const FORM_ENDPOINT=''; /* set to the form service URL that delivers to Kelley's inbox */
+const FORM_ENDPOINT='https://formsubmit.co/ajax/kelleyjh@gmail.com'; /* FormSubmit delivers to Kelley's inbox */
 cf.addEventListener('submit',async e=>{
   e.preventDefault();st.className='status';st.textContent='';
   const fields=[...cf.querySelectorAll('[required]')];let bad=null;
@@ -410,7 +410,7 @@ cf.addEventListener('submit',async e=>{
   if(!FORM_ENDPOINT){st.textContent="Preview only: this form isn't connected to an inbox yet, so nothing was sent.";return}
   const btn=cf.querySelector('button');btn.disabled=true;btn.textContent='Sending…';
   try{
-    const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:cf.name.value,email:cf.email.value,brand:cf.brand.value,topic:cf.topic.value,message:cf.message.value})});
+    const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New message from kelleyjeanneharris.com',_template:'table',_captcha:'false',name:cf.name.value,email:cf.email.value,brand:cf.brand.value,topic:cf.topic.value,message:cf.message.value})});
     if(!r.ok)throw 0;
     cf.reset();st.className='status ok';st.textContent="Thank you! Your message is on its way to Kelley.";
   }catch(_){st.textContent="Something went wrong and your message wasn't sent. Please try again in a moment."}
